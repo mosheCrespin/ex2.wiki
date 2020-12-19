@@ -21,6 +21,15 @@ there is a package in this path `src->gameClient->uti` this package contains 4 o
 `Range2D` this class holding the range between two points from the shape of (x,y), this class using the class `Range`.
 `Range2Range` this class responsible to the conversion between the frame of the GUI to (and from) the world of the game.
 
+# the Pokemon game
+in this game there are 24 levels (0-23), each lavael has a map (a graph) pokemons and agents. the main idea of the game is that every agent will eat as many Pokemon as possible this game Based on communication with the server of the game, the sever sends us the graph and the pokemons, so in our side we need to manage the agents so we will get the best score in the game using our algorithm.
+## So, how does it work?
+at the begining of the game the server sends us the map (a graph) and the pokemons in a Json format, we need to proccess it and decide where to put the agents. after the first initialization the game starts and any agent has his own algorithm to do his best. ofcourse each level as it's own timer(30-60 sec). if you want to understand how exactly the algorithm works, go to `Readme.md`
+## Personal grades
+## chosen screenshots:
+
+
+
 
 
 
